@@ -1,31 +1,81 @@
+/* HEADER */
 .header {
   display: flex;
   justify-content: space-between;
-  padding: 15px;
-  background: blue;
+  align-items: center;
+  padding: 16px 40px;
+  background: #2874f0;
   color: white;
 }
 
 .header__nav {
   display: flex;
-  gap: 15px;
+  gap: 20px;
 }
 
+.header__nav a {
+  color: white;
+}
+
+/* SEARCH */
 .search-bar {
-  padding: 20px;
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
 }
 
 .search-bar__input {
+  width: 500px;
+  padding: 14px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* GRID */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 0 40px 40px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* IMAGE */
+.card__flag {
   width: 100%;
-  max-width: 400px;
-  padding: 10px;
+  height: 160px;
+  object-fit: cover;
 }
 
-.home {
-  padding: 20px;
+/* BODY */
+.card__body {
+  padding: 12px;
 }
 
-.home__placeholder {
-  margin-top: 10px;
-  color: gray;
+.card__name {
+  font-weight: 600;
+}
+
+/* STATUS */
+.home__status {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.home__status--error {
+  color: red;
 }
